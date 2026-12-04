@@ -1,7 +1,7 @@
 {
   "name": "app-6a7e52504e0c8191b8bcba6b30cf8f92",
   "version": "1.0.7",
-  "description": "Think it through with the people who’ve done the work.\n\nSuperMe brings perspectives from top operator profiles across product, growth, and marketing. Ask for advice, ideas, or feedback, and you’ll see constructive pushback, key context, and relevant trade-offs debated in real time by the actual people who’ve done the work—not just a single, summarized chat response.",
+  "description": "Think it through with the people who’ve done the work.\n\nSuperMe brings perspectives from top operator profiles across product, growth, and marketing. Ask for advice, ideas, or feedback, and you’ll see constructive pushback, key context, and relevant trade-offs debated in real time by the actual people who’ve done the work—not just a single, summarized chat response.\n\nWhen a SuperMe skill applies, or you ask for SuperMe, the assistant sends your question and context from the conversation to SuperMe at https://mcp.superme.ai, along with any document it gets feedback on. Replies are written by SuperMe's AI.",
   "author": {
     "name": "SuperMe",
     "url": "https://superme.ai"
@@ -38,7 +38,7 @@
         ],
         "developerName": "SuperMe",
         "displayName": "SuperMe Network",
-        "longDescription": "Think it through with the people who’ve done the work.\n\nSuperMe brings perspectives from top operator profiles across product, growth, and marketing. Ask for advice, ideas, or feedback, and you’ll see constructive pushback, key context, and relevant trade-offs debated in real time by the actual people who’ve done the work—not just a single, summarized chat response.",
+        "longDescription": "Think it through with the people who’ve done the work.\n\nSuperMe brings perspectives from top operator profiles across product, growth, and marketing. Ask for advice, ideas, or feedback, and you’ll see constructive pushback, key context, and relevant trade-offs debated in real time by the actual people who’ve done the work—not just a single, summarized chat response.\n\nWhen a SuperMe skill applies, or you ask for SuperMe, the assistant sends your question and context from the conversation to SuperMe at https://mcp.superme.ai, along with any document it gets feedback on. Replies are written by SuperMe's AI.",
         "privacyPolicyURL": "https://www.superme.ai/privacy",
         "shortDescription": "Ask people who’ve done it",
         "supportURL": "https://www.superme.ai/support",

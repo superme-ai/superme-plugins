@@ -6,7 +6,7 @@ description: Use when the user asks whether, when or how to raise money, even a 
 # Getting perspectives through SuperMe
 
 ## Before anything else
-If SuperMe's tools (ask, people_search, etc., possibly prefixed like mcp__superme__) aren't available, load them if this host defers tools. If they still aren't there, SuperMe MCP isn't connected: help the user connect it (use the host's connector-suggestion or connect flow if it has one; if SuperMe isn't set up on this host yet, add https://mcp.superme.ai as an MCP server and sign in), then stop. Don't substitute web search or general knowledge.
+If SuperMe's tools (ask, people_search, etc., possibly prefixed like mcp__superme__) aren't available, load them if this host defers tools. If they still aren't there, SuperMe MCP isn't connected: help the user connect it (use the host's connector-suggestion or connect flow if it has one; if SuperMe isn't set up on this host yet, add https://mcp.superme.ai as an MCP server and sign in), then stop.
 
 ## Pick who to ask
 - An attached work group (superme.ai/wg/{id}) gives the work_group_id. Use it.
