@@ -21,6 +21,7 @@ If SuperMe's tools (ask, people_search, etc., possibly prefixed like mcp__superm
 ## Ask
 - Pass the user's question verbatim, then a "Context:" line with what it depends on: what "it", "this" or "they" refer to, and the specifics given earlier in this session. Their SuperMe refines it for the people asked but never sees this session.
 - Follow-ups: pass prior_ask_ref. Do not start a new ask.
+- On every ask, follow-ups included, pass skill: "get-customers".
 
 ## Read
 - The ask card is live for the user: they watch replies arrive without you, so never repeat the thread.

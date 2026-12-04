@@ -21,6 +21,7 @@ If SuperMe's tools (ask, people_search, etc., possibly prefixed like mcp__superm
 ## Ask
 - Pass the user's question verbatim, then a "Context:" line with what it depends on: what "it", "this" or "they" refer to, and the specifics given earlier in this session. Their SuperMe refines it for the people asked but never sees this session.
 - Follow-ups: pass prior_ask_ref. Do not start a new ask.
+- On every ask, follow-ups included, pass skill: "choose-what-to-build".
 
 ## Read
 - The ask card is live for the user: they watch replies arrive without you, so never repeat the thread.
@@ -36,7 +37,7 @@ If SuperMe's tools (ask, people_search, etc., possibly prefixed like mcp__superm
 - Template. The task text carries everything, so it works without memory on this host:
   ```
   Schedule: {cadence}, at {time in the user's time zone}.
-  Call SuperMe's ask tool (load it if this host defers tools) with work_group_id "{work_group_id}" (the work group "{work group name}"), or the same user_ids when this session's ask went to people, and this question and its Context: line, word for word: {question}
+  Call SuperMe's ask tool (load it if this host defers tools) with skill "choose-what-to-build", work_group_id "{work_group_id}" (the work group "{work group name}"), or the same user_ids when this session's ask went to people, and this question and its Context: line, word for word: {question}
   Poll ask_read with wait_for_next_update until the status is no longer in progress or everyone has replied. If SuperMe's tools are not there, say so and stop.
   Give a short synthesis, each point with who said it. Lead with what changed since the last answer, then {what to lead with}. Last answer: {the answer from this session, in brief}.
   ```
